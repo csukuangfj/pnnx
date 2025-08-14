@@ -4,6 +4,9 @@ on:
   push:
     tags:
       - '*'
+    branches:
+      - test
+  workflow_dispatch:
 
 env:
   LIBTORCH_VERSION: 2.8.0
